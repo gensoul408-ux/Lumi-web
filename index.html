@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lumi — Bot de Niveles y Experiencia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+    <header class="navbar">
+      <a href="#inicio" class="brand">
+        <span>🐾</span>
+        <span>Lumi</span>
+        <span>🐾</span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#inicio" class="nav-pill active">Inicio</a>
+        <a href="#caracteristicas" class="nav-link">Características</a>
+        <a href="#servidores" class="nav-link">Servidores</a>
+        <a href="#sobre-nosotros" class="nav-link">Sobre Nosotros</a>
+        <a href="#soporte" class="nav-link">Soporte</a>
+      </nav>
+
+      <a href="https://discord.com" target="_blank" rel="noopener noreferrer" class="btn-nav-cta">
+        <span>Invitar a Lumi</span>
+        <span aria-hidden="true">→</span>
+      </a>
+    </header>
+
+    <main id="inicio" class="hero">
+      <div class="hero-content">
+        <div class="badge">
+          <span aria-hidden="true">👑</span>
+          <span>Bot de Niveles y Experiencia</span>
+        </div>
+
+        <h1 class="hero-title">Lumi</h1>
+        <p class="hero-subtitle">
+          Cada <span>nivel</span> cuenta <span aria-hidden="true">✨</span>
+        </p>
+        <p class="hero-desc">
+          Añade diversión y progreso a tu comunidad con nuestro bot de niveles y experiencia.
+        </p>
+
+        <div class="hero-actions">
+          <a href="https://discord.com" target="_blank" rel="noopener noreferrer" class="btn-primary">
+            <span>Invitar a Lumi</span>
+            <span aria-hidden="true">→</span>
+          </a>
+          <a href="#caracteristicas" class="btn-secondary">
+            <span aria-hidden="true">📖</span>
+            <span>Conocer más</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <img src="lumi-hero.gif" alt="Ilustración de Lumi con audífonos y orejas de gato" class="hero-img" />
+      </div>
+    </main>
+
+    <section id="caracteristicas" class="features-section">
+      <div class="features-header">
+        <div class="features-title-group">
+          <span aria-hidden="true">🐾</span>
+          <h2>Características principales</h2>
+        </div>
+        <div class="line"></div>
+        <div class="carousel-controls">
+          <button type="button" id="prevBtn" class="arrow-btn" aria-label="Anterior">←</button>
+          <button type="button" id="nextBtn" class="arrow-btn" aria-label="Siguiente">→</button>
+        </div>
+      </div>
+
+      <div class="cards-grid" id="cardsGrid">
+        <article class="feature-card">
+          <div class="card-icon">📈</div>
+          <h3>Niveles y XP</h3>
+          <p>Gana experiencia y asciende de nivel.</p>
+          <a href="#niveles" class="card-arrow" aria-label="Ver más sobre Niveles y XP">→</a>
+        </article>
+
+        <article class="feature-card">
+          <div class="card-icon">🏆</div>
+          <h3>Rankings</h3>
+          <p>Compite con otros miembros del servidor.</p>
+          <a href="#rankings" class="card-arrow" aria-label="Ver más sobre Rankings">→</a>
+        </article>
+
+        <article class="feature-card">
+          <div class="card-icon">⚙️</div>
+          <h3>Personalización</h3>
+          <p>Adapta el bot a tu comunidad.</p>
+          <a href="#personalizacion" class="card-arrow" aria-label="Ver más sobre Personalización">→</a>
+        </article>
+
+        <article class="feature-card">
+          <div class="card-icon">⭐</div>
+          <h3>Recompensas</h3>
+          <p>Desbloquea premios y logros únicos.</p>
+          <a href="#recompensas" class="card-arrow" aria-label="Ver más sobre Recompensas">→</a>
+        </article>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
