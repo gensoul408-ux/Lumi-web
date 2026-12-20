@@ -6,49 +6,71 @@
   <title>Lumi — Bot de Niveles y Experiencia</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <!-- Decoración ambiental de fondo -->
+  <div class="bg-glow glow-1" aria-hidden="true"></div>
+  <div class="bg-glow glow-2" aria-hidden="true"></div>
+  <div class="bg-paws" aria-hidden="true">
+    <span class="paw p1">🐾</span>
+    <span class="paw p2">✦</span>
+    <span class="paw p3">🐾</span>
+    <span class="paw p4">♡</span>
+    <span class="paw p5">🐾</span>
+    <span class="paw p6">✨</span>
+  </div>
+
   <div class="page-wrapper">
+    <!-- NAVBAR -->
     <header class="navbar">
       <a href="#inicio" class="brand">
-        <span>🐾</span>
+        <span class="brand-icon">🐱</span>
         <span>Lumi</span>
-        <span>🐾</span>
+        <span class="brand-paw">🐾</span>
       </a>
 
-      <nav class="nav-links">
-        <a href="#inicio" class="nav-pill active">Inicio</a>
-        <a href="#caracteristicas" class="nav-link">Características</a>
-        <a href="#servidores" class="nav-link">Servidores</a>
-        <a href="#sobre-nosotros" class="nav-link">Sobre Nosotros</a>
-        <a href="#soporte" class="nav-link">Soporte</a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#inicio" class="nav-pill active">🏠 Inicio</a>
+        <a href="#estadisticas" class="nav-link">📊 Estadísticas</a>
+        <a href="#caracteristicas" class="nav-link">⭐ Características</a>
+        <a href="#comandos" class="nav-link">⌨️ Comandos</a>
+        <a href="#sobre-lumi" class="nav-link">ℹ️ Sobre Lumi</a>
       </nav>
 
-      <a href="https://discord.com" target="_blank" rel="noopener noreferrer" class="btn-nav-cta">
-        <span>Invitar a Lumi</span>
-        <span aria-hidden="true">→</span>
-      </a>
+      <div class="nav-actions">
+        <a href="https://discord.com" target="_blank" rel="noopener noreferrer" class="btn-nav-cta">
+          <span>Invitar a Lumi</span>
+          <span aria-hidden="true">→</span>
+        </a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+      </div>
     </header>
 
+    <!-- HERO / PORTADA -->
     <main id="inicio" class="hero">
       <div class="hero-content">
         <div class="badge">
-          <span aria-hidden="true">👑</span>
+          <span class="badge-dot"></span>
           <span>Bot de Niveles y Experiencia</span>
         </div>
 
-        <h1 class="hero-title">Lumi</h1>
+        <h1 class="hero-title">
+          Lumi<span class="title-paw" aria-hidden="true">🐾</span>
+        </h1>
+
         <p class="hero-subtitle">
           Cada <span>nivel</span> cuenta <span aria-hidden="true">✨</span>
         </p>
+
         <p class="hero-desc">
-          Añade diversión y progreso a tu comunidad con nuestro bot de niveles y experiencia.
+          Añade diversión, rankings, recompensas automáticas y progreso real a tu comunidad de Discord con un estilo único y adorable.
         </p>
 
         <div class="hero-actions">
           <a href="https://discord.com" target="_blank" rel="noopener noreferrer" class="btn-primary">
+            <span aria-hidden="true">🎮</span>
             <span>Invitar a Lumi</span>
             <span aria-hidden="true">→</span>
           </a>
@@ -57,59 +79,210 @@
             <span>Conocer más</span>
           </a>
         </div>
+
+        <div class="social-proof">
+          <div class="avatar-stack" aria-hidden="true">
+            <span>😺</span>
+            <span>🎧</span>
+            <span>⭐</span>
+            <span>🐾</span>
+          </div>
+          <p>Únete a comunidades activas usando a Lumi</p>
+        </div>
       </div>
 
       <div class="hero-visual">
-        <img src="lumi-hero.gif" alt="Ilustración de Lumi con audífonos y orejas de gato" class="hero-img" />
+        <div class="hero-card-glow"></div>
+        <span class="float-sticker s1" aria-hidden="true">✦</span>
+        <span class="float-sticker s2" aria-hidden="true">♡</span>
+        <span class="float-sticker s3" aria-hidden="true">🐾</span>
+        <div class="hero-img-frame">
+          <img src="lumi-hero.gif" alt="Ilustración animada de Lumi con audífonos y orejas de gato" class="hero-img" />
+        </div>
       </div>
     </main>
 
-    <section id="caracteristicas" class="features-section">
-      <div class="features-header">
-        <div class="features-title-group">
-          <span aria-hidden="true">🐾</span>
-          <h2>Características principales</h2>
+    <!-- ESTADÍSTICAS -->
+    <section id="estadisticas" class="section">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-icon" aria-hidden="true">📊</span>
+          <h2>Nuestras Estadísticas</h2>
         </div>
-        <div class="line"></div>
-        <div class="carousel-controls">
-          <button type="button" id="prevBtn" class="arrow-btn" aria-label="Anterior">←</button>
-          <button type="button" id="nextBtn" class="arrow-btn" aria-label="Siguiente">→</button>
-        </div>
+        <a href="#comandos" class="btn-pill-small">Ver comandos →</a>
       </div>
 
-      <div class="cards-grid" id="cardsGrid">
-        <article class="feature-card">
-          <div class="card-icon">📈</div>
-          <h3>Niveles y XP</h3>
-          <p>Gana experiencia y asciende de nivel.</p>
-          <a href="#niveles" class="card-arrow" aria-label="Ver más sobre Niveles y XP">→</a>
+      <div class="stats-grid">
+        <article class="stat-card">
+          <div class="stat-icon">👥</div>
+          <div class="stat-info">
+            <strong class="stat-number" data-target="10" data-suffix="K+">10K+</strong>
+            <span>Miembros activos</span>
+          </div>
+          <span class="stat-arrow" aria-hidden="true">↗</span>
         </article>
 
-        <article class="feature-card">
-          <div class="card-icon">🏆</div>
-          <h3>Rankings</h3>
-          <p>Compite con otros miembros del servidor.</p>
-          <a href="#rankings" class="card-arrow" aria-label="Ver más sobre Rankings">→</a>
+        <article class="stat-card">
+          <div class="stat-icon">🖥️</div>
+          <div class="stat-info">
+            <strong class="stat-number" data-target="250" data-suffix="+">250+</strong>
+            <span>Servidores</span>
+          </div>
+          <span class="stat-arrow" aria-hidden="true">↗</span>
         </article>
 
-        <article class="feature-card">
-          <div class="card-icon">⚙️</div>
-          <h3>Personalización</h3>
-          <p>Adapta el bot a tu comunidad.</p>
-          <a href="#personalizacion" class="card-arrow" aria-label="Ver más sobre Personalización">→</a>
+        <article class="stat-card">
+          <div class="stat-icon">⭐</div>
+          <div class="stat-info">
+            <strong>99.9%</strong>
+            <span>Disponibilidad</span>
+          </div>
+          <span class="stat-arrow" aria-hidden="true">↗</span>
         </article>
 
-        <article class="feature-card">
-          <div class="card-icon">⭐</div>
-          <h3>Recompensas</h3>
-          <p>Desbloquea premios y logros únicos.</p>
-          <a href="#recompensas" class="card-arrow" aria-label="Ver más sobre Recompensas">→</a>
+        <article class="stat-card">
+          <div class="stat-icon">💖</div>
+          <div class="stat-info">
+            <strong>100%</strong>
+            <span>Compromiso</span>
+          </div>
+          <span class="stat-arrow" aria-hidden="true">↗</span>
         </article>
       </div>
     </section>
+
+    <!-- CARACTERÍSTICAS -->
+    <section id="caracteristicas" class="section">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-icon" aria-hidden="true">✨</span>
+          <h2>¿Qué ofrece Lumi?</h2>
+        </div>
+        <span class="header-note">Todo lo que tu servidor necesita</span>
+      </div>
+
+      <div class="features-grid">
+        <article class="feature-card">
+          <div class="card-icon-wrap">🏆</div>
+          <h3>Niveles y XP</h3>
+          <p>Gana experiencia al chatear y demuestra tu actividad en el servidor.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="card-icon-wrap">👑</div>
+          <h3>Rankings</h3>
+          <p>Tablas de clasificación en tiempo real para competir con tu comunidad.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="card-icon-wrap">⚙️</div>
+          <h3>Personalización</h3>
+          <p>Configura mensajes, canales de aviso y multiplicadores a tu gusto.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="card-icon-wrap">🎁</div>
+          <h3>Recompensas</h3>
+          <p>Entrega roles y premios automáticos al alcanzar nuevos niveles.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="card-icon-wrap">🌟</div>
+          <h3>¡Y mucho más!</h3>
+          <p>Tarjetas de perfil, alertas personalizadas y actualizaciones constantes.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- COMANDOS PRINCIPALES -->
+    <section id="comandos" class="section">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-icon" aria-hidden="true">⌨️</span>
+          <h2>Comandos Principales</h2>
+        </div>
+        <span class="header-note">Toca un comando para copiarlo</span>
+      </div>
+
+      <div class="commands-grid">
+        <div class="cmd-card" data-copy="/rank">
+          <div class="cmd-top">
+            <code>/rank</code>
+            <span class="cmd-tag">Perfil</span>
+          </div>
+          <p>Muestra tu nivel actual, barra de experiencia y posición en el servidor.</p>
+        </div>
+
+        <div class="cmd-card" data-copy="/leaderboard">
+          <div class="cmd-top">
+            <code>/leaderboard</code>
+            <span class="cmd-tag">Top</span>
+          </div>
+          <p>Despliega el ranking de los miembros más activos de tu comunidad.</p>
+        </div>
+
+        <div class="cmd-card" data-copy="/rewards">
+          <div class="cmd-top">
+            <code>/rewards</code>
+            <span class="cmd-tag">Premios</span>
+          </div>
+          <p>Consulta los roles y recompensas que se desbloquean al subir de nivel.</p>
+        </div>
+
+        <div class="cmd-card" data-copy="/setup-xp">
+          <div class="cmd-top">
+            <code>/setup-xp</code>
+            <span class="cmd-tag">Admin</span>
+          </div>
+          <p>Configura el canal de notificaciones, canales ignorados y tasa de XP.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE LUMI / BANNER DESTACADO -->
+    <section id="sobre-lumi" class="section">
+      <div class="about-banner">
+        <div class="about-visual">
+          <img src="lumi-hero.gif" alt="Mascota de Lumi" class="about-img" />
+        </div>
+
+        <div class="about-content">
+          <div class="about-title-row">
+            <span aria-hidden="true">📣</span>
+            <h2>Sobre Lumi</h2>
+          </div>
+          <p class="about-desc">
+            Lumi nació para convertir cualquier servidor de Discord en un espacio cálido, activo y divertido, donde cada mensaje y cada nivel se celebran con estilo.
+          </p>
+
+          <ul class="about-list">
+            <li><span aria-hidden="true">✅</span> Fácil de configurar en menos de un minuto.</li>
+            <li><span aria-hidden="true">✅</span> Diseño ligero y estable para comunidades grandes y pequeñas.</li>
+            <li><span aria-hidden="true">✅</span> Pensado para mantener la motivación y la buena vibra.</li>
+          </ul>
+        </div>
+
+        <div class="about-sticker">
+          <span class="sticker-paw" aria-hidden="true">🐾</span>
+          <span>Una web increíble<br>para Lumi ♡</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <p>🐾 Hecho con estilo café y cream para <strong>Lumi</strong> · 2026</p>
+      <div class="footer-links">
+        <a href="#inicio">Inicio</a>
+        <a href="#caracteristicas">Características</a>
+        <a href="#comandos">Comandos</a>
+        <a href="https://discord.com" target="_blank" rel="noopener noreferrer">Discord</a>
+      </div>
+    </footer>
   </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Comando copiado</div>
 
   <script src="script.js"></script>
 </body>
 </html>
-
