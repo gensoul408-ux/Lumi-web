@@ -10,33 +10,58 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <!-- Decoración ambiental de fondo -->
   <div class="bg-glow glow-1" aria-hidden="true"></div>
   <div class="bg-glow glow-2" aria-hidden="true"></div>
+
   <div class="bg-paws" aria-hidden="true">
-    <span class="paw p1">🐾</span>
-    <span class="paw p2">✦</span>
-    <span class="paw p3">🐾</span>
-    <span class="paw p4">♡</span>
-    <span class="paw p5">🐾</span>
-    <span class="paw p6">✨</span>
+    <svg class="decor-svg d-paw-1" viewBox="0 0 64 64" fill="none">
+      <ellipse cx="20" cy="18" rx="6" ry="8" fill="currentColor"/>
+      <ellipse cx="34" cy="14" rx="6" ry="8" fill="currentColor"/>
+      <ellipse cx="47" cy="21" rx="5.5" ry="7.5" fill="currentColor"/>
+      <ellipse cx="14" cy="31" rx="5" ry="7" fill="currentColor"/>
+      <path d="M21 38c0-7 8-12 16-10 8 2 12 9 10 17-2 7-10 9-17 7-7-2-9-7-9-14z" fill="currentColor"/>
+    </svg>
+
+    <svg class="decor-svg d-spark-1" viewBox="0 0 32 32" fill="none">
+      <path d="M16 2L19.5 12.5L30 16L19.5 19.5L16 30L12.5 19.5L2 16L12.5 12.5L16 2Z" fill="currentColor"/>
+    </svg>
+
+    <svg class="decor-svg d-paw-2" viewBox="0 0 64 64" fill="none">
+      <ellipse cx="20" cy="18" rx="6" ry="8" fill="currentColor"/>
+      <ellipse cx="34" cy="14" rx="6" ry="8" fill="currentColor"/>
+      <ellipse cx="47" cy="21" rx="5.5" ry="7.5" fill="currentColor"/>
+      <path d="M21 38c0-7 8-12 16-10 8 2 12 9 10 17-2 7-10 9-17 7-7-2-9-7-9-14z" fill="currentColor"/>
+    </svg>
+
+    <svg class="decor-svg d-heart-1" viewBox="0 0 32 32" fill="none">
+      <path d="M16 27.5C16 27.5 4 20.1 4 11.4C4 7.4 7.1 4.5 10.9 4.5C13.3 4.5 15 5.8 16 7.4C17 5.8 18.7 4.5 21.1 4.5C24.9 4.5 28 7.4 28 11.4C28 20.1 16 27.5 16 27.5Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+    </svg>
   </div>
 
   <div class="page-wrapper">
-    <!-- NAVBAR -->
     <header class="navbar">
       <a href="#inicio" class="brand">
-        <span class="brand-icon">🐱</span>
+        <svg class="brand-cat" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <path d="M7 13L5.5 5.5L12.5 9.5C13.6 9.2 14.8 9 16 9C17.2 9 18.4 9.2 19.5 9.5L26.5 5.5L25 13C26.3 14.7 27 16.8 27 19C27 24.5 22.1 28 16 28C9.9 28 5 24.5 5 19C5 16.8 5.7 14.7 7 13Z" fill="currentColor"/>
+          <circle cx="12" cy="18.5" r="1.6" fill="#1d1411"/>
+          <circle cx="20" cy="18.5" r="1.6" fill="#1d1411"/>
+          <path d="M14.5 22C15.2 22.8 16.8 22.8 17.5 22" stroke="#1d1411" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
         <span>Lumi</span>
-        <span class="brand-paw">🐾</span>
+        <svg class="brand-paw-svg" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <circle cx="7" cy="7.5" r="2" fill="currentColor"/>
+          <circle cx="12" cy="5.5" r="2" fill="currentColor"/>
+          <circle cx="17" cy="7.5" r="2" fill="currentColor"/>
+          <path d="M7.5 14.5C7.5 12 9.7 10.5 12 10.5C14.3 10.5 16.5 12 16.5 14.5C16.5 17 14.5 18.5 12 18.5C9.5 18.5 7.5 17 7.5 14.5Z" fill="currentColor"/>
+        </svg>
       </a>
 
       <nav class="nav-links" id="navLinks">
-        <a href="#inicio" class="nav-pill active">🏠 Inicio</a>
-        <a href="#estadisticas" class="nav-link">📊 Estadísticas</a>
-        <a href="#caracteristicas" class="nav-link">⭐ Características</a>
-        <a href="#comandos" class="nav-link">⌨️ Comandos</a>
-        <a href="#sobre-lumi" class="nav-link">ℹ️ Sobre Lumi</a>
+        <a href="#inicio" class="nav-pill active">Inicio</a>
+        <a href="#estadisticas" class="nav-link">Estadísticas</a>
+        <a href="#caracteristicas" class="nav-link">Características</a>
+        <a href="#comandos" class="nav-link">Comandos</a>
+        <a href="#sobre-lumi" class="nav-link">Sobre Lumi</a>
       </nav>
 
       <div class="nav-actions">
@@ -44,11 +69,16 @@
           <span>Invitar a Lumi</span>
           <span aria-hidden="true">→</span>
         </a>
-        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
       </div>
     </header>
 
-    <!-- HERO / PORTADA -->
     <main id="inicio" class="hero">
       <div class="hero-content">
         <div class="badge">
@@ -57,35 +87,47 @@
         </div>
 
         <h1 class="hero-title">
-          Lumi<span class="title-paw" aria-hidden="true">🐾</span>
+          Lumi
+          <svg class="title-cat-ears" viewBox="0 0 48 28" fill="none" aria-hidden="true">
+            <path d="M6 24L4 6L18 14" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M30 14L44 6L42 24" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
         </h1>
 
         <p class="hero-subtitle">
-          Cada <span>nivel</span> cuenta <span aria-hidden="true">✨</span>
+          Cada <span>nivel</span> cuenta
+          <svg class="inline-spark" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z" fill="currentColor"/>
+          </svg>
         </p>
 
         <p class="hero-desc">
-          Añade diversión, rankings, recompensas automáticas y progreso real a tu comunidad de Discord con un estilo único y adorable.
+          Añade diversión, rankings, recompensas automáticas y progreso real a tu comunidad de Discord con un estilo cálido y único.
         </p>
 
         <div class="hero-actions">
           <a href="https://discord.com" target="_blank" rel="noopener noreferrer" class="btn-primary">
-            <span aria-hidden="true">🎮</span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+              <path d="M19.2 5.4A16.5 16.5 0 0 0 15 4a11.4 11.4 0 0 0-.5 1.1 15.3 15.3 0 0 0-5 0A11.4 11.4 0 0 0 9 4a16.5 16.5 0 0 0-4.2 1.4C2.1 9.4 1.4 13.3 1.7 17.1a16.7 16.7 0 0 0 5.1 2.6c.4-.6.8-1.2 1.1-1.8-.6-.2-1.2-.5-1.8-.8l.4-.3c3.5 1.6 7.3 1.6 10.7 0l.4.3c-.6.3-1.2.6-1.8.8.3.6.7 1.2 1.1 1.8a16.7 16.7 0 0 0 5.1-2.6c.4-4.4-.7-8.2-3.1-11.7ZM8.6 14.7c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Zm6.8 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Z"/>
+            </svg>
             <span>Invitar a Lumi</span>
             <span aria-hidden="true">→</span>
           </a>
           <a href="#caracteristicas" class="btn-secondary">
-            <span aria-hidden="true">📖</span>
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+            </svg>
             <span>Conocer más</span>
           </a>
         </div>
 
         <div class="social-proof">
           <div class="avatar-stack" aria-hidden="true">
-            <span>😺</span>
-            <span>🎧</span>
-            <span>⭐</span>
-            <span>🐾</span>
+            <span>L</span>
+            <span>U</span>
+            <span>M</span>
+            <span>I</span>
           </div>
           <p>Únete a comunidades activas usando a Lumi</p>
         </div>
@@ -93,20 +135,26 @@
 
       <div class="hero-visual">
         <div class="hero-card-glow"></div>
-        <span class="float-sticker s1" aria-hidden="true">✦</span>
-        <span class="float-sticker s2" aria-hidden="true">♡</span>
-        <span class="float-sticker s3" aria-hidden="true">🐾</span>
+        <svg class="float-svg fs-1" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <path d="M14 2L16.8 11.2L26 14L16.8 16.8L14 26L11.2 16.8L2 14L11.2 11.2L14 2Z" fill="currentColor"/>
+        </svg>
+        <svg class="float-svg fs-2" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <path d="M14 24.5C14 24.5 4 18.2 4 10.6C4 7.1 6.7 4.5 10 4.5C12.1 4.5 13.4 5.6 14 7C14.6 5.6 15.9 4.5 18 4.5C21.3 4.5 24 7.1 24 10.6C24 18.2 14 24.5 14 24.5Z" fill="currentColor"/>
+        </svg>
         <div class="hero-img-frame">
           <img src="lumi-hero.gif" alt="Ilustración animada de Lumi con audífonos y orejas de gato" class="hero-img" />
         </div>
       </div>
     </main>
 
-    <!-- ESTADÍSTICAS -->
     <section id="estadisticas" class="section">
       <div class="section-header">
         <div class="section-title-group">
-          <span class="section-icon" aria-hidden="true">📊</span>
+          <svg class="sec-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="6" y1="20" x2="6" y2="11"/>
+            <line x1="12" y1="20" x2="12" y2="5"/>
+            <line x1="18" y1="20" x2="18" y2="14"/>
+          </svg>
           <h2>Nuestras Estadísticas</h2>
         </div>
         <a href="#comandos" class="btn-pill-small">Ver comandos →</a>
@@ -114,7 +162,14 @@
 
       <div class="stats-grid">
         <article class="stat-card">
-          <div class="stat-icon">👥</div>
+          <div class="stat-icon">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+              <circle cx="9" cy="7" r="4"/>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+            </svg>
+          </div>
           <div class="stat-info">
             <strong class="stat-number" data-target="10" data-suffix="K+">10K+</strong>
             <span>Miembros activos</span>
@@ -123,7 +178,14 @@
         </article>
 
         <article class="stat-card">
-          <div class="stat-icon">🖥️</div>
+          <div class="stat-icon">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="3" width="20" height="7" rx="2"/>
+              <rect x="2" y="14" width="20" height="7" rx="2"/>
+              <circle cx="6" cy="6.5" r="1" fill="currentColor"/>
+              <circle cx="6" cy="17.5" r="1" fill="currentColor"/>
+            </svg>
+          </div>
           <div class="stat-info">
             <strong class="stat-number" data-target="250" data-suffix="+">250+</strong>
             <span>Servidores</span>
@@ -132,7 +194,11 @@
         </article>
 
         <article class="stat-card">
-          <div class="stat-icon">⭐</div>
+          <div class="stat-icon">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+              <path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17l-5.9 3.5 1.2-6.5-4.8-4.6 6.6-.9L12 2.5z"/>
+            </svg>
+          </div>
           <div class="stat-info">
             <strong>99.9%</strong>
             <span>Disponibilidad</span>
@@ -141,7 +207,11 @@
         </article>
 
         <article class="stat-card">
-          <div class="stat-icon">💖</div>
+          <div class="stat-icon">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+              <path d="M12 21s-7.5-4.8-9.5-10.2C1.1 7.1 3.7 4 7 4c2 0 3.8 1 5 2.6C13.2 5 15 4 17 4c3.3 0 5.9 3.1 4.5 6.8C19.5 16.2 12 21 12 21z"/>
+            </svg>
+          </div>
           <div class="stat-info">
             <strong>100%</strong>
             <span>Compromiso</span>
@@ -151,11 +221,12 @@
       </div>
     </section>
 
-    <!-- CARACTERÍSTICAS -->
     <section id="caracteristicas" class="section">
       <div class="section-header">
         <div class="section-title-group">
-          <span class="section-icon" aria-hidden="true">✨</span>
+          <svg class="sec-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2l2.2 6.8L21 11l-6.8 2.2L12 20l-2.2-6.8L3 11l6.8-2.2L12 2z"/>
+          </svg>
           <h2>¿Qué ofrece Lumi?</h2>
         </div>
         <span class="header-note">Todo lo que tu servidor necesita</span>
@@ -163,42 +234,74 @@
 
       <div class="features-grid">
         <article class="feature-card">
-          <div class="card-icon-wrap">🏆</div>
+          <div class="card-icon-wrap">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/>
+              <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/>
+              <path d="M4 22h16"/>
+              <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/>
+              <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/>
+              <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/>
+            </svg>
+          </div>
           <h3>Niveles y XP</h3>
           <p>Gana experiencia al chatear y demuestra tu actividad en el servidor.</p>
         </article>
 
         <article class="feature-card">
-          <div class="card-icon-wrap">👑</div>
+          <div class="card-icon-wrap">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m2 18 2-10 5.5 4.5L12 6l2.5 6.5L20 8l2 10H2z"/>
+              <path d="M2 21h20"/>
+            </svg>
+          </div>
           <h3>Rankings</h3>
           <p>Tablas de clasificación en tiempo real para competir con tu comunidad.</p>
         </article>
 
         <article class="feature-card">
-          <div class="card-icon-wrap">⚙️</div>
+          <div class="card-icon-wrap">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="3"/>
+              <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+            </svg>
+          </div>
           <h3>Personalización</h3>
           <p>Configura mensajes, canales de aviso y multiplicadores a tu gusto.</p>
         </article>
 
         <article class="feature-card">
-          <div class="card-icon-wrap">🎁</div>
+          <div class="card-icon-wrap">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="8" width="18" height="4" rx="1"/>
+              <path d="M12 8v13"/>
+              <path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/>
+              <path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/>
+            </svg>
+          </div>
           <h3>Recompensas</h3>
           <p>Entrega roles y premios automáticos al alcanzar nuevos niveles.</p>
         </article>
 
         <article class="feature-card">
-          <div class="card-icon-wrap">🌟</div>
+          <div class="card-icon-wrap">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+            </svg>
+          </div>
           <h3>¡Y mucho más!</h3>
           <p>Tarjetas de perfil, alertas personalizadas y actualizaciones constantes.</p>
         </article>
       </div>
     </section>
 
-    <!-- COMANDOS PRINCIPALES -->
     <section id="comandos" class="section">
       <div class="section-header">
         <div class="section-title-group">
-          <span class="section-icon" aria-hidden="true">⌨️</span>
+          <svg class="sec-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="4 17 10 11 4 5"/>
+            <line x1="12" y1="19" x2="20" y2="19"/>
+          </svg>
           <h2>Comandos Principales</h2>
         </div>
         <span class="header-note">Toca un comando para copiarlo</span>
@@ -239,7 +342,6 @@
       </div>
     </section>
 
-    <!-- SOBRE LUMI / BANNER DESTACADO -->
     <section id="sobre-lumi" class="section">
       <div class="about-banner">
         <div class="about-visual">
@@ -248,7 +350,9 @@
 
         <div class="about-content">
           <div class="about-title-row">
-            <span aria-hidden="true">📣</span>
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 11l19-9-9 19-2-8-8-2z"/>
+            </svg>
             <h2>Sobre Lumi</h2>
           </div>
           <p class="about-desc">
@@ -256,22 +360,41 @@
           </p>
 
           <ul class="about-list">
-            <li><span aria-hidden="true">✅</span> Fácil de configurar en menos de un minuto.</li>
-            <li><span aria-hidden="true">✅</span> Diseño ligero y estable para comunidades grandes y pequeñas.</li>
-            <li><span aria-hidden="true">✅</span> Pensado para mantener la motivación y la buena vibra.</li>
+            <li>
+              <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor" aria-hidden="true">
+                <path fill-rule="evenodd" d="M16.7 5.3a1 1 0 0 1 0 1.4l-8 8a1 1 0 0 1-1.4 0l-4-4a1 1 0 1 1 1.4-1.4L8 12.6l7.3-7.3a1 1 0 0 1 1.4 0z" clip-rule="evenodd"/>
+              </svg>
+              <span>Fácil de configurar en menos de un minuto.</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor" aria-hidden="true">
+                <path fill-rule="evenodd" d="M16.7 5.3a1 1 0 0 1 0 1.4l-8 8a1 1 0 0 1-1.4 0l-4-4a1 1 0 1 1 1.4-1.4L8 12.6l7.3-7.3a1 1 0 0 1 1.4 0z" clip-rule="evenodd"/>
+              </svg>
+              <span>Diseño ligero y estable para comunidades grandes y pequeñas.</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor" aria-hidden="true">
+                <path fill-rule="evenodd" d="M16.7 5.3a1 1 0 0 1 0 1.4l-8 8a1 1 0 0 1-1.4 0l-4-4a1 1 0 1 1 1.4-1.4L8 12.6l7.3-7.3a1 1 0 0 1 1.4 0z" clip-rule="evenodd"/>
+              </svg>
+              <span>Pensado para mantener la motivación y la buena vibra.</span>
+            </li>
           </ul>
         </div>
 
         <div class="about-sticker">
-          <span class="sticker-paw" aria-hidden="true">🐾</span>
-          <span>Una web increíble<br>para Lumi ♡</span>
+          <svg class="sticker-paw-svg" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <circle cx="9" cy="10" r="3" fill="currentColor"/>
+            <circle cx="16" cy="7" r="3" fill="currentColor"/>
+            <circle cx="23" cy="10" r="3" fill="currentColor"/>
+            <path d="M10 19.5C10 16 12.8 14 16 14C19.2 14 22 16 22 19.5C22 23 19.3 25 16 25C12.7 25 10 23 10 19.5Z" fill="currentColor"/>
+          </svg>
+          <span>Una web increíble<br>para Lumi</span>
         </div>
       </div>
     </section>
 
-    <!-- FOOTER -->
     <footer class="footer">
-      <p>🐾 Hecho con estilo café y cream para <strong>Lumi</strong> · 2026</p>
+      <p>Hecho con estilo café y crema para <strong>Lumi</strong> · 2026</p>
       <div class="footer-links">
         <a href="#inicio">Inicio</a>
         <a href="#caracteristicas">Características</a>
